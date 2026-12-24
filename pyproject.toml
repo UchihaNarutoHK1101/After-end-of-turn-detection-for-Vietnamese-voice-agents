@@ -38,6 +38,8 @@ packages = ["src/after_a"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
+# Thư mục tạm nằm trong repo, vì thư mục tạm mặc định trên Windows có thể bị từ chối quyền đọc.
+addopts = "--basetemp=.pytest_tmp"
 
 [tool.ruff]
 line-length = 100

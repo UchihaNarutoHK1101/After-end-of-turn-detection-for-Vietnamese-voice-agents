@@ -1,4 +1,5 @@
 .venv/
+.pytest_tmp/
 __pycache__/
 data/
 models/

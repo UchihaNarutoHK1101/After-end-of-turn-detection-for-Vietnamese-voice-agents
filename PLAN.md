@@ -295,7 +295,7 @@ Không cắt: gán nhãn bằng tay, tách test, phân tích lỗi.
 
 ## 11. Tiến độ
 
-- [ ] T0 Dựng repo (đã chạy trên CPU, còn thiếu bước in ra tên GPU trên laptop)
+- [ ] T0 Dựng repo (laptop đã nhận RTX 4060; còn chờ chạy lại 8 test bị lỗi thư mục tạm trên Windows)
 - [x] T1 Nạp Smart Turn
 - [x] T2 Điểm quyết định
 - [x] T3 Baseline
