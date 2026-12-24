@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+data/
+models/
+runs/
+*.wav
+*.mp3
+*.npz
+*.pt
+*.onnx
+label_kit/nhan_*.csv
+# Có giọng người thật và đáp án: lấy từ file zip khởi đầu, không đưa lên repo công khai
+label_kit/gan_nhan.html
+label_kit/dap_an_KHONG_MO_TRUOC.csv
